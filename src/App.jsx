@@ -1,15 +1,18 @@
-import "./App.css";
+import Alert from "./components/Alert";
 
 function App() {
   return (
-    <div className="App">
-      <div className="button-components-section">
-        {/* Render ตัว Button 2 แบบ */}
-      </div>
-      <hr />
-      <div className="alert-components-section">
-        {/* Render ตัว Alert 4 แบบ */}
-      </div>
+    <div
+      style={{
+        width: "calc(100% - 48px)",
+        maxWidth: "1200px",
+        margin: "40px auto",
+      }}
+    >
+      <Alert type="error" />
+      <Alert type="warning" />
+      <Alert type="info" />
+      <Alert type="success" />
     </div>
   );
 }
